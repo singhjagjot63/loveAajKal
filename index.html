@@ -221,6 +221,29 @@ footer .bless-note strong { font-weight: 600; }
 footer .fateh { margin: 18px 0 0; letter-spacing: .2em; text-transform: uppercase; font-size: .85rem; color: var(--gold-deep); font-weight: 600; }
 footer .banner { margin: 28px calc(50% - 50vw) 0; height: clamp(110px, 24vw, 250px); background-image: var(--art-banner); background-size: cover; background-position: center bottom; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 42%); mask-image: linear-gradient(to bottom, transparent, #000 42%); }
 
+@media (max-width: 640px) {
+  section { padding: 48px 16px; }
+  .hero { padding-top: 44px; }
+  .edge { width: 20px; }
+  .col { padding-inline: 4px; }
+  .count { padding: 20px 12px 18px; margin-top: 32px; }
+  .count ul { gap: 4px; }
+  .count .u { font-size: .7rem; letter-spacing: .1em; }
+  .events::before { left: 50%; top: 0; bottom: 0; display: none; }
+  .ev { grid-template-columns: 1fr; gap: 12px; justify-items: center; }
+  .medal { width: 78px; height: 78px; }
+  .card { width: 100%; text-align: left; }
+  .rows li { font-size: .9rem; letter-spacing: .05em; gap: 6px; }
+  .rows li time { white-space: normal; }
+  .links { gap: 8px 14px; }
+  .music { top: calc(env(safe-area-inset-top, 0px) + 10px); right: 10px; padding: 10px 12px; }
+  footer .banner { margin-top: 22px; }
+}
+@media (max-width: 400px) {
+  .count ul { grid-template-columns: repeat(2, 1fr); gap: 10px 8px; }
+  .names .n { font-size: clamp(1.75rem, 8.5vw, 2.4rem); letter-spacing: .06em; }
+  .card h3.script { font-size: clamp(2rem, 8.5vw, 2.6rem); }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .cover { transition: none; }
