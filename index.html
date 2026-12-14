@@ -236,10 +236,12 @@ footer .banner { margin: 28px calc(50% - 50vw) 0; height: clamp(110px, 24vw, 250
   .rows li { font-size: .9rem; letter-spacing: .05em; gap: 6px; }
   .rows li time { white-space: normal; }
   .links { gap: 8px 14px; }
-  .music { top: calc(env(safe-area-inset-top, 0px) + 10px); right: 10px; padding: 8px 10px; gap: 6px; font-size: .72rem; letter-spacing: .1em; }
-  .music svg { width: 16px; height: 16px; }
-  .music .bars { height: 12px; margin-left: 0; }
-  .music .bars span { width: 2px; }
+  .music { top: calc(env(safe-area-inset-top, 0px) + 10px); right: 10px; width: 40px; height: 40px; padding: 0; gap: 0; border-radius: 50%; justify-content: center; font-size: 0; letter-spacing: 0; box-shadow: 0 4px 12px rgba(74,31,38,.08); }
+  .music span:not(.bars) { display: none; }
+  .music svg { width: 18px; height: 18px; }
+  .music .bars { display: none; margin-left: 0; height: 14px; }
+  .music.on svg { display: none; }
+  .music.on .bars { display: inline-flex; }
   footer .banner { margin-top: 22px; }
 }
 @media (max-width: 400px) {
